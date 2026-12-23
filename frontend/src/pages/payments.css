@@ -1,0 +1,56 @@
+.pay-page { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); font-variant-numeric:tabular-nums; font-size:.93rem; padding-bottom:32px }
+.customer-pay { max-width:760px; margin:24px auto }
+.pay-page h2,.pay-page h3 { margin:0; font:700 1.85rem/1.2 var(--font-display); letter-spacing:-.025em }
+.pay-page h3 { font-size:1.25rem }
+.pay-page p { margin:8px 0; font-size:.9rem }
+.pay-page small,.pay-meta { display:block; color:#586459; font-size:.82rem; margin:4px 0 }
+.pay-row { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:8px 14px }
+.pay-hero { background:#163e32; color:white; border-radius:20px; padding:clamp(18px,3vw,28px) }
+.pay-hero>strong { display:block; font:700 2.6rem/1.2 var(--font-display); color:#ffcf88; margin:5px 0 18px }
+.pay-hero small { color:#e1eddf }
+.pay-hero>.pay-row { border-top:1px solid #ffffff30; padding-top:14px; font-size:.85rem }
+.pay-hero b { display:block; font-size:1.1rem }
+.pay-page .btn { min-height:44px }
+.pay-hero .btn { background:#ffcf88; color:#153b30; width:100%; margin-top:20px; font-weight:800 }
+.debt-list { max-height:245px; overflow:auto; margin-top:12px }
+.debt-list button,.account-line { color:inherit; cursor:pointer; background:none; border:0; border-top:1px solid #ffffff30; display:flex; align-items:center; justify-content:space-between; font-size:.94rem; font-weight:700; width:100%; padding:10px 0; text-align:left; gap:10px }
+.account-line { border-color:var(--border) }
+.account-line span:last-child { text-align:right }
+.debt-list b { flex:none; font-size:.95rem }
+.debt-list button:hover,.account-line:hover { text-decoration:underline }
+.pay-switch,.pay-actions { display:flex; gap:6px }
+.pay-actions { margin-top:12px; flex-wrap:wrap }
+.pay-actions button { flex:auto }
+.pay-switch { background:#e8ede5; border-radius:14px; padding:4px }
+.pay-switch button { min-height:44px; flex:auto; color:#264f42; font-size:.86rem; background:none; padding:4px; border-radius:11px; border:none; font-weight:700; cursor:pointer }
+.pay-switch button[aria-pressed=true] { color:white; background:#1b523f }
+.pay-detail { border-bottom:1px solid var(--border); padding:8px 0 }
+.pay-detail:last-child { border:0 }
+.pay-detail summary { display:flex; align-items:center; gap:8px; min-height:46px }
+.pay-detail summary::after { content:"+"; margin-left:auto; font-size:1.15rem }
+.pay-detail[open] summary::after { content:"−" }
+.pay-detail summary>div { flex:1; font-size:.88rem }
+.bill-lines { padding:10px 12px; margin:8px 0; background:#f6f6ef; border-radius:12px; font-size:.85rem }
+.bill-lines>div+div { margin-top:12px }
+.pay-form { display:grid; gap:14px; grid-template-columns:minmax(0,1fr) }
+.pay-form .field .pay-row { margin-top:8px; flex-wrap:nowrap }
+.pay-form .field button { flex:none; padding-inline:10px; font-size:.84rem }
+.pay-form img { max-width:100%; max-height:180px }
+.pay-form input,.pay-search { padding:12px; font-size:16px; border:1px solid var(--border); border-radius:12px; width:100% }
+.pay-message { color:#164936; background:#e0f0e4; padding:14px; border-radius:12px }
+.pay-page [role=alert] { color:#a43322 }
+.history-entry+.history-entry { border-top:1px solid var(--border); padding-top:14px }
+.compact-pay { gap:10px; padding-bottom:16px }
+@media(max-width:720px){
+  .shop-tabs .nav-pill { font-size:.82rem; padding-inline:2px }
+  .shop-tabs { gap:2px }
+  .customer-pay { margin-top:16px }
+  .pay-page { gap:12px }
+  .pay-page .badge { white-space:normal }
+  .pay-switch button { font-size:.8rem }
+}
+.transfer-address { background:#f5f6ee; padding:10px; border-radius:12px; margin-bottom:14px }
+.transfer-address strong { user-select:all }
+.pay-form .field input[type=file] { margin-top:8px }
+.pay-hero .debt-list button { min-height:52px }
+.pay-hero .debt-list button:focus-visible { outline-offset:-3px }

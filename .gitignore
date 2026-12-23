@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.mv.db
+*.trace.db
+*.pem
+*.key
+backend/target/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+.idea/
+.vscode/
